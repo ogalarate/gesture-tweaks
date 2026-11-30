@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Gesture Tweaks
+Comment=Control your PC with hand gestures
+Exec="/home/qobiljon/Desktop/PROJECTS/gesture app/run.sh"
+Icon=/home/qobiljon/Desktop/PROJECTS/gesture app/icon.svg
+Terminal=false
+Categories=Utility;
+Keywords=gesture;hand;camera;
+StartupNotify=false
